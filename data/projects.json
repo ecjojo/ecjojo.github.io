@@ -1,5 +1,13 @@
 [
   {
+    "title": "OmniRPG",
+    "description": "AI 文字冒險遊戲創作平台，讓你創作和遊玩有記憶的互動故事。",
+    "image": "assets/portfolio/omnirpg-cover.webp",
+    "year": 2026,
+    "kind": "AI 創作平台",
+    "url": "https://omnirpg.cc/"
+  },
+  {
     "title": "Garden 遊戲實錄",
     "description": "遊戲畫面",
     "image": "assets/portfolio/garden-gameplay.webp",
